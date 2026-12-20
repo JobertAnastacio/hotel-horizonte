@@ -24,7 +24,11 @@
     --texto: "Red Hat Display", verdana, sans-serif;
 }
 
+header{
+    background-color: var(--destaque);
+}
 div#cama{
+    margin: auto;
     height: 100vh;
     background: var(--destaque) url(imagens/cama-hotel.png)  bottom center /cover no-repeat scroll;
     position: relative;
@@ -40,6 +44,9 @@ div.color{
     left: 0;
 }
 div.texto{
+    height: 100%;
+    width: 80%;
+    margin: auto;
     z-index: 2;
     position: relative;
     color: var(--principal);
@@ -60,7 +67,7 @@ div.texto{
     display: flex;
     flex-flow: row;
     justify-content: left;
-    width: 80%;
+    width: 100%;
     gap: 30px;
     border-top: 0.9px solid var(--principal);
 }
@@ -106,10 +113,11 @@ nav p{
 }
 /* fim 1° parte */
 
-div#janela{/*tentar com back ground image*/
+div#janela{
     background: var(--destaque);
     height: 100vh;
-    width: 100%;
+    width: 80%;
+    margin: auto;
     overflow: hidden;
     position: relative;
     display: flex;
@@ -134,7 +142,7 @@ div.text{
 }
 .text h2{
     font-family: var(--titulo);
-    font-size: 5em;
+    font-size: 4em;
     padding: 40px;
     color: var(--principal);
     position: relative;
@@ -145,7 +153,7 @@ div.text{
 /* fim parte 2° */
 
 article.luxo{
-    height: 90vh;
+    height: 100vh;
     background-color: var(--principal);
     display: flex;
     flex-flow: column nowrap;
@@ -196,7 +204,7 @@ div.textopt1{
 
 article.comodidades{
     background-color: var(--destaque);
-    height: 80vh;
+    height: 90vh;
     width: 100%;
     display: flex;
     flex-flow: column ;
